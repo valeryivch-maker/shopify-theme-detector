@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopify Theme &amp; App Detector — Instant Store Tech Stack Inspector (Chrome Extension)</title>
+  <meta name="description" content="Detect any Shopify store's theme name, version, and installed apps in one click. Lightweight Manifest V3 Chrome extension with 100% local privacy.">
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #131a2a;
+      --border: #243049;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #10b981;
+      --accent-hover: #059669;
+      --blue: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+    header {
+      padding: 24px 0; border-bottom: 1px solid var(--border);
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+    }
+    .logo { font-weight: 800; font-size: 18px; color: #fff; display: flex; align-items: center; gap: 8px; }
+    .badge { background: rgba(16,185,129,0.15); color: var(--accent); padding: 3px 8px; border-radius: 6px; font-size: 11px; font-weight: 700; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; margin-left: 18px; }
+    nav a:hover { color: #fff; }
+    .hero { text-align: center; padding: 64px 0 48px; }
+    .hero h1 { font-size: 38px; line-height: 1.2; font-weight: 800; color: #fff; margin-bottom: 16px; }
+    .hero p { font-size: 18px; color: var(--muted); max-width: 660px; margin: 0 auto 28px; }
+    .cta-group { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 13px 24px; border-radius: 10px; font-weight: 700;
+      font-size: 15px; text-decoration: none; transition: 0.15s;
+    }
+    .btn-primary { background: var(--accent); color: #052e16; }
+    .btn-primary:hover { background: var(--accent-hover); color: #fff; }
+    .btn-secondary { background: var(--card); color: #fff; border: 1px solid var(--border); }
+    .btn-secondary:hover { border-color: var(--blue); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin: 40px 0; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; }
+    .card h3 { color: #fff; font-size: 17px; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 14px; }
+    .pricing { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin: 48px 0; }
+    .price-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 28px; }
+    .price-card.pro { border-color: var(--accent); }
+    .price { font-size: 34px; font-weight: 800; color: #fff; margin: 10px 0; }
+    .price span { font-size: 14px; color: var(--muted); font-weight: 400; }
+    ul { list-style: none; margin: 16px 0 24px; }
+    ul li { padding: 6px 0; font-size: 14px; color: var(--text); }
+    ul li::before { content: "✓ "; color: var(--accent); font-weight: 700; }
+    .privacy { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 32px; margin: 48px 0; }
+    .privacy h2 { color: #fff; font-size: 22px; margin-bottom: 14px; }
+    .privacy h3 { color: var(--blue); font-size: 15px; margin: 16px 0 6px; }
+    .privacy p { color: var(--muted); font-size: 14px; }
+    footer { text-align: center; padding: 32px 0; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">🔍 Shopify Theme &amp; App Detector <span class="badge">MV3</span></div>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#privacy">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Reveal Any Shopify Store's Theme &amp; App Stack in One Click</h1>
+      <p>Built for e-commerce founders, Shopify agencies, and CRO specialists. Instantly inspect active themes, version metadata, and installed Shopify apps directly inside your browser.</p>
+      <div class="cta-group">
+        <a href="https://google.com" class="btn btn-primary" target="_blank" rel="noopener">Add to Chrome — Free</a>
+        <a href="https://gumroad.com" class="btn btn-secondary" target="_blank" rel="noopener">Get Lifetime Pro ($9)</a>
+      </div>
+    </section>
+
+    <section id="features" class="grid">
+      <div class="card">
+        <h3>🎨 Instant Theme Detection</h3>
+        <p>Identify exact Shopify theme names (Dawn, Impulse, Prestige, custom builds), theme IDs, and schema versions without digging through page source code.</p>
+      </div>
+      <div class="card">
+        <h3>🧩 App &amp; Integration Stack</h3>
+        <p>Automatically detect installed review widgets, upsell tools, email marketing scripts, analytics pixels, and subscription apps running on the storefront.</p>
+      </div>
+      <div class="card">
+        <h3>⚡ 100% Local &amp; Private</h3>
+        <p>Runs locally on the active tab only when you click the icon. Zero background tracking, zero remote servers, and full Manifest V3 compliance.</p>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+      <div class="price-card">
+        <h3>Free Edition</h3>
+        <div class="price">$0 <span>/ forever</span></div>
+        <ul>
+          <li>Instant Shopify platform &amp; theme detection</li>
+          <li>Theme name &amp; version preview</li>
+          <li>Up to 3 detected apps per store</li>
+          <li>100% local browser execution</li>
+        </ul>
+        <a href="https://google.com" class="btn btn-secondary" style="width:100%; text-align:center;" target="_blank" rel="noopener">Install Free Extension</a>
+      </div>
+      <div class="price-card pro">
+        <h3>Pro License (Lifetime)</h3>
+        <div class="price">$9 <span>/ one-time payment</span></div>
+        <ul>
+          <li>Full unlimited app &amp; tech stack detection</li>
+          <li>Complete theme ID &amp; metadata insights</li>
+          <li>1-Click report copy for client pitches &amp; audits</li>
+          <li>Lifetime updates — no recurring subscriptions</li>
+        </ul>
+        <a href="https://gumroad.com" class="btn btn-primary" style="width:100%; text-align:center;" target="_blank" rel="noopener">Unlock Lifetime Pro ($9)</a>
+      </div>
+    </section>
+
+    <section id="privacy" class="privacy">
+      <h2>Privacy Policy</h2>
+      <p><strong>Effective Date:</strong> December 2026</p>
+      <h3>1. Data Collection &amp; Local Execution</h3>
+      <p>Shopify Theme &amp; App Detector operates 100% locally within your Google Chrome browser. The extension inspects publicly accessible front-end storefront metadata (such as Shopify theme variables and public script tags) strictly on the active tab when you click the extension icon.</p>
+      <h3>2. No Personal Data or Browsing History</h3>
+      <p>We do not collect, store, log, or transmit your browsing history, personal information, store credentials, or customer data to any external server.</p>
+      <h3>3. License Verification</h3>
+      <p>If you choose to activate a Pro License key purchased via Gumroad, the extension sends only your anonymized license key to Gumroad's official license verification API solely to validate your purchase status.</p>
+      <h3>4. Contact &amp; Support</h3>
+      <p>For support inquiries or privacy questions, contact us via our Gumroad product page or GitHub repository.</p>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Shopify Theme &amp; App Detector. Not affiliated with or endorsed by Shopify Inc.</p>
+    </footer>
+  </div>
+</body>
+</html>
